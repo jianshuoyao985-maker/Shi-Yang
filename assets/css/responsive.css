@@ -1,0 +1,1696 @@
+/* =========================================================
+   食养知味 · Responsive layout
+   Mobile-first product, tuned for tablets and presentation screens.
+   ========================================================= */
+
+@media (min-width: 1025px) {
+  .tab-bar {
+    display: none;
+  }
+  body.has-tabbar {
+    padding-bottom: 0;
+  }
+  .toast-stack {
+    bottom: 30px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .home-hero__inner {
+    gap: 34px;
+  }
+  .hero-art__label--one {
+    left: -1%;
+  }
+  .hero-art__label--two {
+    right: -1%;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 72px;
+    --gutter: clamp(18px, 4vw, 34px);
+  }
+
+  .tab-bar {
+    display: block;
+  }
+
+  .primary-nav {
+    display: none;
+  }
+
+  .home-hero {
+    min-height: auto;
+    padding-top: 46px;
+  }
+
+  .home-hero__inner {
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  }
+
+  .home-meta {
+    width: 100%;
+  }
+
+  .home-title {
+    font-size: clamp(2.8rem, 5.2vw, 4.3rem);
+  }
+
+  .hero-art__label {
+    padding: 10px 13px;
+  }
+
+  .ingredient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .badge-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .achievement-layout {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  }
+
+  .profile-badges {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    padding-top: 36px;
+    padding-bottom: 48px;
+  }
+
+  .home-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .home-copy {
+    max-width: 640px;
+  }
+
+  .home-title {
+    font-size: clamp(2.9rem, 8.4vw, 4.4rem);
+  }
+
+  html[lang="en"] .home-title {
+    font-size: clamp(2.6rem, 7.4vw, 4rem);
+  }
+
+  .home-intro {
+    max-width: 52ch;
+  }
+
+  .hero-art {
+    width: min(100%, 510px);
+    margin-inline: auto;
+  }
+
+  .home-strip__inner {
+    justify-content: center;
+  }
+
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    padding: 24px 24px 23px;
+  }
+
+  .value-card__icon {
+    margin-bottom: 15px;
+  }
+
+  .journey-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 14px;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .theme-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-feature__art {
+    min-height: 260px;
+    order: -1;
+  }
+
+  .theme-feature__body {
+    padding-top: 24px;
+  }
+
+  .theme-minor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-minor {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    min-height: 160px;
+  }
+
+  .theme-minor__art {
+    height: 100%;
+    min-height: 160px;
+  }
+
+  .journey-detail-hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .journey-cover {
+    max-height: 540px;
+    aspect-ratio: 4 / 4.3;
+    width: min(100%, 470px);
+    margin-inline: auto;
+  }
+
+  .journey-detail-copy {
+    max-width: 660px;
+  }
+
+  .journey-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .season-tabs {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .season-tab {
+    padding: 13px 12px 12px;
+  }
+
+  .season-tab__read {
+    margin-top: 6px;
+  }
+
+  .season-reading-progress {
+    margin-top: 10px;
+  }
+
+  .solar-fact {
+    padding: 17px 16px;
+  }
+
+  .culture-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-aside {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .culture-emblem {
+    grid-row: span 2;
+  }
+
+  .matching-section__head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .achievement-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .result-card-wrap {
+    position: static;
+    width: min(100%, 480px);
+    margin-inline: auto;
+  }
+
+  .achievement-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .stat-panel {
+    grid-column: span 2;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .completion-story {
+    grid-column: span 2;
+  }
+
+  .offline-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .offline-hero__art {
+    order: -1;
+    aspect-ratio: 1.7 / 1;
+  }
+
+  .experience-card {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card__art {
+    min-height: 230px;
+    aspect-ratio: 1.8 / 1;
+  }
+
+  .profile-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-badges {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Static vertical trail on tablet/mobile */
+  .map-board {
+    min-height: 0;
+    padding: 25px 18px 25px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .map-board::before {
+    content: "";
+    position: absolute;
+    left: 27px;
+    top: 46px;
+    bottom: 52px;
+    border-left: 1px dashed rgba(147, 116, 59, 0.46);
+    pointer-events: none;
+  }
+
+  .map-board__scenery {
+    opacity: 0.5;
+  }
+
+  .map-trail {
+    display: none;
+  }
+
+  .map-station {
+    position: relative;
+    inset: auto !important;
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .station-pin {
+    left: -34px !important;
+    top: 17px !important;
+    width: 26px;
+    height: 26px;
+  }
+
+  .station-card {
+    width: 100%;
+  }
+
+  .station-card__desc {
+    margin-left: 61px;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --header-height: 66px;
+    --gutter: 18px;
+    --tabbar-height: 68px;
+    --radius-lg: 22px;
+    --radius-xl: 26px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+
+  .site-header__inner {
+    gap: 12px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand__seal {
+    width: 37px;
+    height: 37px;
+    border-radius: 7px;
+    font-size: 0.78rem;
+  }
+
+  .brand__zh {
+    font-size: 0.96rem;
+    letter-spacing: 0.1em;
+  }
+
+  .brand__en {
+    font-size: 0.47rem;
+    letter-spacing: 0.15em;
+  }
+
+  .lang-switch__btn {
+    min-width: 39px;
+    min-height: 29px;
+    padding: 3px 8px;
+    font-size: 0.66rem;
+  }
+
+  .tab-bar {
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: calc(100% - 20px);
+    border-radius: 21px;
+  }
+
+  .tab-bar__inner {
+    height: 100%;
+  }
+
+  .tab-bar__link {
+    min-height: 54px;
+    font-size: 0.58rem;
+  }
+
+  .tab-bar__link svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .toast-stack {
+    bottom: calc(var(--tabbar-height) + 22px + env(safe-area-inset-bottom));
+    width: calc(100% - 26px);
+  }
+
+  .toast {
+    font-size: 0.73rem;
+    padding: 11px 14px;
+  }
+
+  .page {
+    padding-top: 26px;
+    padding-bottom: 60px;
+  }
+
+  .home-hero {
+    padding-top: 27px;
+    padding-bottom: 36px;
+  }
+
+  .home-lockup {
+    margin-bottom: 20px;
+  }
+
+  .home-lockup__mark {
+    width: 43px;
+    height: 43px;
+    font-size: 0.9rem;
+  }
+
+  .home-lockup__zh {
+    font-size: 0.9rem;
+  }
+
+  .home-lockup__en {
+    font-size: 0.49rem;
+  }
+
+  .home-title {
+    margin-bottom: 18px;
+    font-size: clamp(2.55rem, 10.5vw, 3.8rem);
+    line-height: 1.08;
+  }
+
+  html[lang="en"] .home-title {
+    font-size: clamp(2.3rem, 9.5vw, 3.4rem);
+  }
+
+  .home-subline {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 15px;
+  }
+
+  .home-intro {
+    margin-bottom: 25px;
+    font-size: 0.94rem;
+    line-height: 1.75;
+  }
+
+  .home-actions {
+    gap: 10px;
+    margin-bottom: 28px;
+    width: 100%;
+  }
+
+  .home-actions .btn--primary {
+    min-height: 50px;
+    flex: 1 1 auto;
+  }
+
+  .home-actions__hint {
+    font-size: 0.68rem;
+    width: 100%;
+  }
+
+  .home-meta {
+    padding-top: 17px;
+    gap: 8px 0;
+  }
+
+  .home-meta__item {
+    padding-right: 14px;
+    margin-right: 14px;
+  }
+
+  .home-meta__num {
+    font-size: 1.25rem;
+  }
+
+  .home-meta__label {
+    font-size: 0.58rem;
+  }
+
+  .hero-art {
+    width: min(100%, 420px);
+  }
+
+  .hero-art__label {
+    padding: 8px 11px;
+    border-radius: 10px;
+  }
+
+  .hero-art__label--one {
+    left: 0;
+    top: 14%;
+  }
+
+  .hero-art__label--two {
+    right: 0;
+    bottom: 12%;
+  }
+
+  .hero-art__label-zh {
+    font-size: 0.8rem;
+  }
+
+  .hero-art__label-en {
+    font-size: 0.54rem;
+  }
+
+  .hero-art__seal {
+    width: 46px;
+    height: 46px;
+    font-size: 0.58rem;
+  }
+
+  .home-strip__inner {
+    justify-content: flex-start;
+    gap: 9px;
+    padding-block: 11px;
+  }
+
+  .home-strip__saying {
+    font-size: 0.8rem;
+  }
+
+  .home-strip__tag {
+    font-size: 0.58rem;
+  }
+
+  .home-philosophy {
+    padding: 44px 0;
+  }
+
+  .journey-preview {
+    padding: 22px 18px;
+  }
+
+  .journey-step__name {
+    font-size: 0.77rem;
+  }
+
+  .journey-step__en {
+    font-size: 0.55rem;
+  }
+
+  .home-closing {
+    padding: 48px 0;
+  }
+
+  .home-closing__panel {
+    padding: 32px 20px;
+  }
+
+  .home-closing h2 {
+    font-size: 1.75rem;
+  }
+
+  .theme-feature {
+    min-height: 0;
+  }
+
+  .theme-feature__art {
+    min-height: 190px;
+  }
+
+  .theme-feature__body {
+    padding: 23px 20px 26px;
+  }
+
+  .theme-feature h2 {
+    font-size: 2rem;
+  }
+
+  .theme-feature__en {
+    font-size: 0.97rem;
+  }
+
+  .theme-feature p {
+    font-size: 0.82rem;
+  }
+
+  .theme-feature__badge {
+    margin-bottom: 15px;
+  }
+
+  .theme-feature__cta {
+    margin-top: 19px;
+  }
+
+  .theme-minor {
+    grid-template-columns: 115px 1fr;
+    min-height: 140px;
+  }
+
+  .theme-minor__art {
+    min-height: 140px;
+  }
+
+  .theme-minor__body {
+    padding: 16px 14px;
+  }
+
+  .theme-minor h3 {
+    font-size: 0.98rem;
+  }
+
+  .theme-minor__en {
+    font-size: 0.68rem;
+  }
+
+  .theme-minor p {
+    font-size: 0.7rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .theme-minor__status {
+    top: 9px;
+    right: 9px;
+    font-size: 0.49rem;
+    padding: 4px 7px;
+  }
+
+  .journey-detail-copy h1 {
+    font-size: clamp(2.8rem, 13vw, 4rem);
+  }
+
+  .journey-detail-copy__en {
+    font-size: 1.12rem;
+    margin-bottom: 18px;
+  }
+
+  .journey-cover {
+    max-height: 460px;
+    border-radius: 22px;
+  }
+
+  .rules-card,
+  .about-card {
+    padding: 22px 18px;
+  }
+
+  .journey-detail-copy .btn-row .btn {
+    flex: 1 1 auto;
+  }
+
+  .map-summary {
+    padding: 18px;
+    gap: 16px;
+  }
+
+  .map-summary__right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+
+  .progress-orb {
+    width: 65px;
+    height: 65px;
+  }
+
+  .progress-orb__value {
+    font-size: 1.32rem;
+  }
+
+  .score-mini {
+    padding-left: 14px;
+    margin-left: auto;
+  }
+
+  .score-mini__value {
+    font-size: 1.35rem;
+  }
+
+  .map-board {
+    padding: 20px 14px 20px 42px;
+  }
+
+  .map-board::before {
+    left: 23px;
+    top: 42px;
+    bottom: 48px;
+  }
+
+  .station-pin {
+    left: -30px !important;
+    top: 15px !important;
+    width: 23px;
+    height: 23px;
+    font-size: 0.59rem;
+  }
+
+  .station-card {
+    padding: 14px 15px;
+    border-radius: 17px;
+  }
+
+  .station-card__medallion {
+    width: 40px;
+    height: 40px;
+  }
+
+  .station-card__medallion svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .station-card__names h3 {
+    font-size: 1.02rem;
+  }
+
+  .station-card__desc {
+    margin-left: 53px;
+    font-size: 0.68rem;
+  }
+
+  .station-card__foot {
+    margin-top: 10px;
+    padding-top: 9px;
+    font-size: 0.58rem;
+  }
+
+  .station-card__step {
+    font-size: 0.53rem;
+  }
+
+  .station-card__status {
+    font-size: 0.51rem;
+  }
+
+  .collection-bar {
+    padding: 13px 14px;
+    margin-bottom: 18px;
+  }
+
+  .collection-bar__text {
+    font-size: 0.68rem;
+  }
+
+  .ingredient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ingredient-card {
+    border-radius: 18px;
+  }
+
+  .ingredient-card__art {
+    aspect-ratio: 1.05 / 1;
+  }
+
+  .ingredient-card__body {
+    padding: 13px 13px 14px;
+  }
+
+  .ingredient-card__kicker {
+    font-size: 0.58rem;
+  }
+
+  .ingredient-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .ingredient-card__en {
+    font-size: 0.77rem;
+  }
+
+  .ingredient-card__desc {
+    font-size: 0.66rem;
+    -webkit-line-clamp: 2;
+    margin-top: 7px;
+  }
+
+  .ingredient-card__foot {
+    margin-top: 10px;
+    padding-top: 9px;
+    font-size: 0.59rem;
+  }
+
+  .ingredient-card__mark {
+    font-size: 0.49rem;
+    padding: 4px 6px;
+  }
+
+  .ingredient-card__index {
+    font-size: 1.55rem;
+    left: 10px;
+    bottom: 7px;
+  }
+
+  .mission-complete-banner {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .mission-complete-banner h3 {
+    font-size: 1.15rem;
+  }
+
+  .mission-complete-banner .btn {
+    width: 100%;
+  }
+
+  .solar-intro-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .solar-fact {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 13px 16px;
+  }
+
+  .solar-fact__value {
+    min-width: 50px;
+    font-size: 1.16rem;
+    margin-bottom: 0;
+  }
+
+  .solar-fact__label {
+    font-size: 0.7rem;
+  }
+
+  .season-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .season-panel__art {
+    height: 155px;
+  }
+
+  .season-panel__body {
+    padding: 18px;
+  }
+
+  .season-panel__season-label {
+    left: 15px;
+    bottom: 12px;
+  }
+
+  .season-panel__season-label strong {
+    font-size: 1.65rem;
+  }
+
+  .season-panel p {
+    font-size: 0.8rem;
+  }
+
+  .matching-section {
+    padding: 19px 16px;
+  }
+
+  .match-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .match-column {
+    gap: 7px;
+  }
+
+  .match-item {
+    padding: 11px 12px;
+    font-size: 0.74rem;
+  }
+
+  .match-column--stories .match-item {
+    min-height: 58px;
+  }
+
+  .match-item__mark {
+    width: 20px;
+    height: 20px;
+    font-size: 0.55rem;
+  }
+
+  .classification-hint {
+    font-size: 0.67rem;
+  }
+
+  .culture-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-emblem {
+    grid-row: auto;
+    padding: 22px 20px;
+  }
+
+  .culture-emblem__seal {
+    margin-bottom: 20px;
+    width: 47px;
+    height: 47px;
+  }
+
+  .culture-progress-card {
+    display: none;
+  }
+
+  .culture-section__toggle {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .culture-section__num {
+    width: 32px;
+    height: 32px;
+    font-size: 0.74rem;
+  }
+
+  .culture-section__title h3 {
+    font-size: 1rem;
+  }
+
+  .culture-section__state {
+    font-size: 0.54rem;
+  }
+
+  .culture-section__body {
+    padding: 0 16px 19px 16px;
+  }
+
+  .culture-section__body p {
+    font-size: 0.8rem;
+  }
+
+  .culture-quiz-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .culture-quiz-card__index {
+    width: 30px;
+    height: 30px;
+  }
+
+  .challenge-hero {
+    padding: 21px 18px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .challenge-hero h1 {
+    font-size: 2rem;
+  }
+
+  .challenge-hero__score {
+    align-self: stretch;
+    justify-content: flex-end;
+  }
+
+  .challenge-stage__head {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .challenge-stage__num {
+    width: 32px;
+    height: 32px;
+    font-size: 0.75rem;
+  }
+
+  .challenge-stage__title h2 {
+    font-size: 1.04rem;
+  }
+
+  .challenge-stage__body {
+    padding: 16px;
+  }
+
+  .identify-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .identify-art {
+    min-height: 0;
+    aspect-ratio: 1.25 / 1;
+  }
+
+  .identify-copy h3 {
+    font-size: 1.2rem;
+  }
+
+  .match-game {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .scenario-card {
+    padding: 15px;
+  }
+
+  .challenge-complete {
+    padding: 28px 18px;
+  }
+
+  .challenge-complete .result-seal {
+    width: 74px;
+    height: 74px;
+    font-size: 1.3rem;
+  }
+
+  .challenge-complete h2 {
+    font-size: 1.75rem;
+  }
+
+  .challenge-stat {
+    min-width: 94px;
+    padding: 11px;
+  }
+
+  .achievement-hero {
+    padding-bottom: 27px;
+  }
+
+  .achievement-hero__seal {
+    width: 77px;
+    height: 77px;
+    font-size: 1.18rem;
+  }
+
+  .achievement-hero h1 {
+    font-size: clamp(2.3rem, 9vw, 3.2rem);
+  }
+
+  .achievement-hero__en {
+    font-size: 1.03rem;
+  }
+
+  .result-card-wrap {
+    width: 100%;
+  }
+
+  .result-card {
+    min-height: 490px;
+    padding: 26px 22px;
+  }
+
+  .result-card__hero {
+    padding: 26px 0 22px;
+  }
+
+  .result-card__hero h2 {
+    font-size: 2rem;
+  }
+
+  .result-card__stat {
+    padding: 11px 9px;
+  }
+
+  .result-card__stat b {
+    font-size: 1.2rem;
+  }
+
+  .result-card__stat span {
+    font-size: 0.45rem;
+  }
+
+  .achievement-detail {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .stat-panel {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .completion-story {
+    grid-column: auto;
+  }
+
+  .badge-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .badge-card {
+    padding: 16px 10px 14px;
+  }
+
+  .badge-card__art {
+    width: 84px;
+    height: 84px;
+  }
+
+  .badge-card h3 {
+    font-size: 0.87rem;
+  }
+
+  .badge-card p {
+    font-size: 0.6rem;
+  }
+
+  .badge-section__head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .offline-hero {
+    padding: 20px;
+  }
+
+  .offline-hero__art {
+    aspect-ratio: 1.5 / 1;
+  }
+
+  .offline-hero__copy h1 {
+    font-size: 2.2rem;
+  }
+
+  .experience-card__body {
+    padding: 18px;
+  }
+
+  .experience-card__art {
+    min-height: 190px;
+    aspect-ratio: 1.65 / 1;
+  }
+
+  .experience-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .offline-disclaimer {
+    padding: 14px;
+    font-size: 0.71rem;
+  }
+
+  .profile-hero {
+    padding: 19px;
+  }
+
+  .profile-avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 1.15rem;
+  }
+
+  .profile-identity h1 {
+    font-size: 1.7rem;
+  }
+
+  .profile-score {
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding-top: 15px;
+  }
+
+  .profile-badges {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .profile-badge {
+    padding: 8px 3px;
+  }
+
+  .profile-badge svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .panel__head,
+  .panel__body {
+    padding-inline: 16px;
+  }
+
+  .timeline__item {
+    grid-template-columns: 74px 18px 1fr;
+    gap: 9px;
+  }
+
+  .timeline__time {
+    font-size: 0.55rem;
+  }
+
+  .profile-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .modal-layer {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .modal-panel,
+  .modal-panel--wide,
+  .modal-panel--compact {
+    width: 100%;
+    max-height: 93vh;
+    border-radius: 24px 24px 0 0;
+    animation: sheetIn 300ms var(--ease-out) both;
+  }
+
+  @keyframes sheetIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ingredient-sheet {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .ingredient-sheet__aside {
+    display: grid;
+    grid-template-columns: 128px 1fr;
+    gap: 14px;
+    align-items: center;
+    padding: 17px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .ingredient-sheet__art {
+    position: static;
+    width: 128px;
+    height: 128px;
+    aspect-ratio: 1;
+  }
+
+  .ingredient-sheet__aside-note {
+    margin-top: 0;
+    font-size: 0.63rem;
+  }
+
+  .ingredient-sheet__main {
+    padding: 18px;
+  }
+
+  .ingredient-sheet__top {
+    padding-right: 30px;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+  }
+
+  .ingredient-sheet__heading h2 {
+    font-size: 2.1rem;
+  }
+
+  .sheet-section__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .confirm-body {
+    padding: 26px 20px 22px;
+  }
+
+  .confirm-actions .btn {
+    flex: 1 1 auto;
+  }
+
+  .not-found {
+    min-height: 50vh;
+  }
+}
+
+@media (max-width: 560px) {
+  .ingredient-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ingredient-card {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    min-height: 170px;
+  }
+
+  .ingredient-card__art {
+    height: 100%;
+    min-height: 170px;
+    aspect-ratio: auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+
+  .ingredient-card__body {
+    padding: 14px 14px 13px;
+  }
+
+  .ingredient-card__desc {
+    -webkit-line-clamp: 4;
+  }
+
+  .ingredient-card__foot {
+    margin-top: auto;
+    padding-top: 8px;
+  }
+
+  .ingredient-card__badges {
+    top: 8px;
+    right: 8px;
+  }
+
+  .ingredient-card__index {
+    font-size: 1.45rem;
+  }
+
+  .season-tabs {
+    gap: 7px;
+  }
+
+  .season-tab__glyph {
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+  }
+
+  .season-tab__name {
+    font-size: 0.73rem;
+  }
+
+  .season-tab__en {
+    font-size: 0.61rem;
+  }
+
+  .solar-intro-strip {
+    margin-bottom: 18px;
+  }
+
+  .journey-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .home-meta__item {
+    padding-right: 10px;
+    margin-right: 10px;
+  }
+
+  .home-meta__label {
+    display: none;
+  }
+
+  .hero-art__label--one {
+    left: -4px;
+  }
+
+  .hero-art__label--two {
+    right: -4px;
+  }
+
+  .brand__en {
+    display: none;
+  }
+
+  .achievement-hero p {
+    font-size: 0.82rem;
+  }
+
+  .result-card {
+    min-height: 460px;
+    padding: 23px 18px;
+  }
+
+  .result-card__brand-text span {
+    display: none;
+  }
+
+  .result-card__hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .badge-card__art {
+    width: 75px;
+    height: 75px;
+  }
+
+  .profile-badges {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .theme-minor {
+    grid-template-columns: 94px 1fr;
+    min-height: 128px;
+  }
+
+  .theme-minor__art {
+    min-height: 128px;
+  }
+
+  .theme-minor__body {
+    padding: 13px 12px;
+  }
+
+  .theme-minor__status {
+    display: none;
+  }
+
+  .journey-facts .chip {
+    font-size: 0.64rem;
+    min-height: 31px;
+  }
+
+  .journey-cover {
+    max-height: 420px;
+  }
+
+  .tab-bar__link {
+    font-size: 0.54rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand__text {
+    display: none;
+  }
+
+  .home-title {
+    font-size: 2.4rem;
+  }
+
+  html[lang="en"] .home-title {
+    font-size: 2.15rem;
+  }
+
+  .theme-feature__art {
+    min-height: 165px;
+  }
+
+  .journey-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art__label {
+    display: none;
+  }
+
+  .hero-art__seal {
+    width: 42px;
+    height: 42px;
+    font-size: 0.52rem;
+  }
+
+  .season-tabs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .challenge-hero__score-ring {
+    width: 55px;
+    height: 55px;
+    font-size: 1.1rem;
+  }
+
+  .result-card__stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .result-card__stat:last-child {
+    grid-column: span 2;
+  }
+}
+
+/* ---------------------------------------------------------
+   Final page-level adaptations
+   --------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .season-sidebar {
+    position: static;
+  }
+
+  .winter-case {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .winter-case {
+    grid-template-columns: 1fr;
+  }
+
+  .winter-case__art {
+    min-height: 190px;
+    aspect-ratio: 1.9 / 1;
+  }
+
+  .winter-case__copy {
+    padding: 27px 24px 30px;
+  }
+
+  .solar-guide {
+    flex-wrap: wrap;
+  }
+
+  .solar-guide__count {
+    margin-left: 57px;
+  }
+
+  .achievement-detail > .jump-panel,
+  .achievement-detail > .btn-row {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .solar-guide {
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .solar-guide__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .solar-guide__count {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .solar-intro-strip {
+    border-radius: var(--radius-md);
+  }
+
+  .solar-fact {
+    padding: 14px 11px;
+  }
+
+  .solar-fact__value {
+    font-size: 1.2rem;
+  }
+
+  .season-panel__body {
+    padding: 18px;
+  }
+
+  .season-panel__art {
+    height: 180px;
+  }
+
+  .winter-case {
+    border-radius: var(--radius-lg);
+    margin-bottom: 34px;
+  }
+
+  .winter-case__copy h2 {
+    font-size: 1.65rem;
+  }
+
+  .map-next {
+    border-radius: var(--radius-md);
+    padding: 11px 14px;
+    font-size: 0.7rem;
+  }
+
+  .map-complete .btn {
+    width: 100%;
+  }
+
+  .culture-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .culture-emblem {
+    grid-row: auto;
+  }
+
+  .culture-keywords {
+    margin-top: 10px;
+  }
+
+  .achievement-detail {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .jump-grid {
+    gap: 18px;
+  }
+
+  .result-share-tip {
+    text-align: left;
+  }
+
+  .profile-side {
+    gap: 14px;
+  }
+
+  .profile-data-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-source {
+    text-align: left;
+  }
+
+  .badge-grid,
+  .profile-badges {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .badge-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-badges {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .jump-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-detail > .jump-panel,
+  .achievement-detail > .btn-row {
+    grid-column: auto;
+  }
+
+  .profile-data {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  /* Long map title needs a narrower display size on phones. */
+  .page--map .page-heading h1 {
+    font-size: clamp(1.95rem, 8.2vw, 2.6rem);
+    line-height: 1.18;
+    letter-spacing: 0.015em;
+    text-wrap: balance;
+  }
+
+  .map-summary__copy p {
+    font-size: 0.74rem;
+    line-height: 1.5;
+  }
+
+  .station-card__desc {
+    font-size: 0.7rem;
+  }
+
+  /* The ingredient modal becomes a bottom sheet: one readable column. */
+  .ingredient-sheet__aside {
+    display: grid;
+    grid-template-columns: 108px minmax(0, 1fr);
+    gap: 14px;
+    align-items: center;
+    padding: 18px;
+  }
+
+  .ingredient-sheet__art {
+    position: static;
+    height: 108px;
+  }
+
+  .ingredient-sheet__aside-note {
+    margin-top: 0;
+    font-size: 0.68rem;
+    line-height: 1.55;
+  }
+
+  /* Keep the completion CTA usable on narrow English layouts. */
+  .mission-complete-banner__badge {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+    border-radius: var(--radius-lg);
+  }
+
+  .mission-complete-banner__badge .btn {
+    flex: 1 1 100%;
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* Do not let aspect-ratio + min-height force the winter art wider than the page. */
+  .winter-case__art {
+    min-height: 0;
+    aspect-ratio: 1.65 / 1;
+  }
+}

@@ -1,0 +1,647 @@
+/* =========================================================
+   食养知味 · Round four
+   Hotline, pick-up shelf, chopping board and heritage echo.
+   Original CSS, no external assets.
+   ========================================================= */
+
+.guide-note__call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  padding: 6px 10px;
+  border: 1px solid rgba(82, 121, 111, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.54);
+  color: var(--jade-deep);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.guide-note__call:hover {
+  border-color: var(--jade);
+  background: #fff;
+}
+
+.guide-note__call svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* ---------- Hotline ---------- */
+.hotline {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hotline-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hotline-head h1 {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.3vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.18;
+}
+
+.hotline-seal {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--red);
+  color: #fff7eb;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.hotline-intro {
+  display: grid;
+  justify-items: center;
+  padding: 28px 12px 10px;
+  text-align: center;
+}
+
+.hotline-portrait {
+  width: 92px;
+  height: 92px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(196, 166, 106, 0.5);
+  border-radius: 50%;
+  background: var(--gold-soft);
+  overflow: hidden;
+}
+
+.hotline-portrait svg {
+  width: 100%;
+  height: 100%;
+}
+
+.hotline-intro h2 {
+  margin: 5px 0 9px;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+  font-weight: 500;
+}
+
+.hotline-intro > p:not(.eyebrow) {
+  max-width: 40ch;
+  margin: 0 0 18px;
+  color: var(--muted-strong);
+  line-height: 1.75;
+}
+
+.hotline-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  max-width: 54ch;
+  margin: 17px auto 0;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.hotline-disclaimer svg {
+  flex: 0 0 auto;
+  width: 13px;
+  height: 13px;
+  margin-top: 2px;
+}
+
+.hotline-call {
+  padding-top: 18px;
+}
+
+.hotline-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--jade-deep);
+  color: #eef4ef;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+}
+
+.hotline-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hotline-live i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #cfe2d5;
+  box-shadow: 0 0 0 4px rgba(207, 226, 213, 0.12);
+  animation: hotlinePulse 1.7s ease-in-out infinite;
+}
+
+@keyframes hotlinePulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.hotline-time {
+  color: rgba(238, 244, 239, 0.7);
+  font-variant-numeric: tabular-nums;
+}
+
+.hotline-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: min(315px, 40vh);
+  margin: 12px 0;
+  padding: 8px 2px;
+  overflow-y: auto;
+}
+
+.hotline-message {
+  width: fit-content;
+  max-width: 82%;
+  padding: 9px 12px;
+  border-radius: 14px 14px 14px 4px;
+  background: var(--paper-deep, #f1ede2);
+  color: var(--ink);
+}
+
+.hotline-message--visitor {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px;
+  background: var(--jade-deep);
+  color: #f4f8f2;
+}
+
+.hotline-message__who {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--gold-deep);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hotline-message--visitor .hotline-message__who {
+  color: #d9e4d9;
+}
+
+.hotline-message p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.hotline-message.is-thinking p {
+  color: var(--muted);
+  letter-spacing: 0.2em;
+}
+
+.hotline-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.hotline-chip {
+  max-width: 100%;
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--jade-deep);
+  font-family: var(--font-body);
+  font-size: 0.66rem;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hotline-chip:hover {
+  border-color: var(--jade);
+}
+
+.hotline-form {
+  display: flex;
+  gap: 8px;
+}
+
+.hotline-form input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 42px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+}
+
+.hotline-form input:focus {
+  border-color: var(--jade);
+  outline: none;
+}
+
+/* ---------- Pick-up shelf ---------- */
+.shop-section {
+  margin-top: clamp(42px, 6vw, 70px);
+}
+
+.shop-note {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 12px 0 20px;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.shop-note svg {
+  width: 13px;
+  height: 13px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.shop-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.shop-card__mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(196, 166, 106, 0.55);
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--jade-deep);
+  font-family: var(--font-display);
+  font-size: 1rem;
+}
+
+.shop-card h3 {
+  margin: 13px 0 7px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.shop-card > p {
+  flex: 1 1 auto;
+  margin: 0 0 16px;
+  color: var(--muted-strong);
+  font-size: 0.76rem;
+  line-height: 1.7;
+}
+
+.shop-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: none;
+  color: var(--jade-deep);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.shop-card__action:hover {
+  border-bottom-color: var(--jade);
+}
+
+.shop-card__action.is-added {
+  color: var(--gold-deep);
+}
+
+.shop-card__action svg {
+  width: 13px;
+  height: 13px;
+}
+
+.shop-order h2 {
+  margin: 6px 0 15px;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+.shop-order__list {
+  display: grid;
+  gap: 9px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.shop-order__list li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.shop-order__list .shop-card__mark {
+  width: 32px;
+  height: 32px;
+  font-size: 0.86rem;
+}
+
+.shop-order__list strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+.shop-order__list p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.6;
+}
+
+.shop-order__empty {
+  color: var(--muted);
+}
+
+.shop-order__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.65;
+}
+
+.shop-order__note svg {
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  margin-top: 2px;
+}
+
+/* ---------- Chopping board ---------- */
+.kitchen-prep {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px dashed rgba(82, 121, 111, 0.36);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.44);
+}
+
+.kitchen-prep .kitchen-step-head {
+  margin-bottom: 8px;
+}
+
+.kitchen-prep__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.kitchen-prep__item {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-body);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.kitchen-prep__item:hover {
+  border-color: var(--jade);
+}
+
+.kitchen-prep__item:active {
+  transform: scale(0.98);
+}
+
+.kitchen-prep__item svg {
+  width: 16px;
+  height: 16px;
+  color: var(--jade);
+}
+
+.kitchen-prep__item span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.73rem;
+}
+
+.kitchen-prep__item small {
+  grid-column: 2;
+  color: var(--gold-deep);
+  font-size: 0.62rem;
+}
+
+.kitchen-prep__item.is-chopped {
+  border-color: rgba(196, 166, 106, 0.6);
+  background: var(--gold-soft);
+}
+
+.kitchen-prep__item.is-chopped svg {
+  color: var(--gold-deep);
+}
+
+.kitchen-prep__item.is-chopped small {
+  color: var(--jade-deep);
+}
+
+/* ---------- Heritage echo ---------- */
+.heritage-echo {
+  margin: 13px 0;
+  padding: 13px 14px;
+  border: 1px solid rgba(196, 166, 106, 0.42);
+  border-radius: 11px;
+  background: linear-gradient(135deg, rgba(196, 166, 106, 0.13), rgba(255, 255, 255, 0.68));
+}
+
+.heritage-echo__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--gold-deep);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.heritage-echo__head strong {
+  color: var(--jade-deep);
+  font-weight: 600;
+}
+
+.heritage-echo h4 {
+  margin: 7px 0 4px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.heritage-echo p {
+  margin: 0 0 6px;
+  color: var(--muted-strong);
+  font-size: 0.72rem;
+  line-height: 1.65;
+}
+
+.heritage-echo small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.62rem;
+  line-height: 1.5;
+}
+
+/* ---------- Passport inside profile / achievement ---------- */
+.passport.profile-passport,
+.passport.achievement-passport {
+  width: 100%;
+  max-width: none;
+  margin: 26px 0;
+}
+
+.profile-passport .passport__hint,
+.achievement-passport .passport__hint {
+  margin-bottom: 0;
+}
+
+.result-card__role {
+  margin: 7px 0 0;
+  color: rgba(247, 245, 239, 0.74);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hotline-head {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-note__call {
+    margin-left: 0;
+  }
+
+  .hotline-head h1 {
+    font-size: 1.5rem;
+  }
+
+  .hotline-seal {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hotline-intro {
+    padding: 22px 4px 6px;
+  }
+
+  .hotline-portrait {
+    width: 76px;
+    height: 76px;
+  }
+
+  .hotline-thread {
+    height: min(280px, 38vh);
+  }
+
+  .hotline-message {
+    max-width: 90%;
+  }
+
+  .hotline-form .btn {
+    padding-inline: 15px;
+  }
+
+  .kitchen-prep__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shop-card {
+    padding: 16px;
+  }
+
+  .shop-card h3 {
+    font-size: 1rem;
+  }
+
+  .shop-order h2 {
+    font-size: 1.45rem;
+  }
+
+  .heritage-echo__head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .passport.profile-passport,
+  .passport.achievement-passport {
+    margin: 18px 0;
+  }
+}
