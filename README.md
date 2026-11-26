@@ -38,10 +38,10 @@ http://127.0.0.1:8123/
 
 如果系统已把 Python 加入 PATH，也可以使用 `python -m http.server 8123 --bind 127.0.0.1`。不要直接双击 `index.html`，否则部分浏览器会限制本地存储行为。
 
-本次开发机上 Python 未加入 PATH，真实路径为：
+如果 Python 未加入 PATH，将其完整路径填入 `$py` 后再运行：
 
 ```powershell
-$py = "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe"
+$py = "C:\path\to\python.exe"
 & $py -m http.server 8123 --bind 127.0.0.1
 ```
 
@@ -291,7 +291,7 @@ shiyang-zhiyi/
 运行：
 
 ```powershell
-$py = "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe"
+$py = "python"   # 或填写本机 python.exe 的完整路径
 & $py tools/qa_flow.py
 & $py tools/qa_layout.py
 & $py tools/qa_mobile_all.py

@@ -246,11 +246,11 @@ python -m http.server 8123 --bind 127.0.0.1
 # 终端 2：headless Chrome（保持运行）
 & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --remote-debugging-port=9222 --user-data-dir="$env:TEMP\shiyang-qa" --window-size=1280,1000 about:blank
 
-# 终端 3：自动化
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_flow.py
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_layout.py
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_mobile_all.py
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_i18n_keys.py
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_round3_langs.py
-& "C:\Users\Aurora\AppData\Local\Programs\Python\Python312\python.exe" tools/qa_corrupt.py
+# 终端 3：自动化（若 python 不在 PATH，请替换为完整路径）
+python tools/qa_flow.py
+python tools/qa_layout.py
+python tools/qa_mobile_all.py
+python tools/qa_i18n_keys.py
+python tools/qa_round3_langs.py
+python tools/qa_corrupt.py
 ```
