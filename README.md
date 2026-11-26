@@ -8,6 +8,10 @@
 
 > English summary: A static, mobile-first cultural exploration experience about Chinese food, seasonal customs and traditional dietary wisdom. No framework, no build step, no backend, no third-party runtime dependency.
 
+**在线体验（GitHub Pages）**：<https://jianshuoyao985-maker.github.io/Shi-Yang/>
+
+> GitHub 仓库为控制体积未提交本地 `qa/` 测试截图；源码、测试脚本与文档均已提交，完整测试证据保留在本地项目。
+
 ---
 
 ## 1. 快速启动
@@ -162,7 +166,7 @@ shiyang-zhiyi/
 │  ├─ COPYRIGHT-CHECK.md           版权与依赖合规检查
 │  ├─ DEVELOPMENT-LOG.md           开发阶段、关键决策与修复记录
 │  └─ TEST-REPORT.md               实际测试记录
-├─ qa/                             自动化测试截图与结果（测试证据）
+├─ qa/                             自动化测试截图与结果（本地保留；仓库未上传）
 └─ tools/                          可复现的 Chrome CDP 测试脚本
 ```
 
